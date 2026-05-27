@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f6f8fb;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1f4fd8;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #1f4fd8;
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.section {
+  padding: 4rem 1.25rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, #1f4fd8, #5f8cff);
+  color: white;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.tag {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #1f4fd8;
+  padding: 0.8rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #172554;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 1.8rem;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2rem;
+}
+
+.filter {
+  border: 1px solid #1f4fd8;
+  background: white;
+  color: #1f4fd8;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.filter.active,
+.filter:hover {
+  background: #1f4fd8;
+  color: white;
+}
+
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.4rem;
+}
+
+.evidence-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.evidence-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.evidence-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #dbeafe;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.category {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  color: #1f4fd8;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.card-content h3 {
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.contact-box {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 3rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #172554;
+  color: white;
+}
+
+.hide {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 64px;
+    right: 1rem;
+    width: 220px;
+    flex-direction: column;
+    background: white;
+    padding: 1rem;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}
+
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 40px 20px;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.image-modal.show {
+  display: block;
+}
+
+.image-modal img {
+  max-width: 90%;
+  max-height: 75vh;
+  border-radius: 12px;
+  background: white;
+}
+
+.modal-close {
+  position: fixed;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 42px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-text {
+  color: white;
+  max-width: 800px;
+  margin: 20px auto 0;
+}
+
+.modal-text h3 {
+  margin-bottom: 8px;
+}
+
+.modal-text p {
+  color: #e5e7eb;
+}
+
+.evidence-card {
+  cursor: pointer;
+}

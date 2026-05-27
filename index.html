@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Practice Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Duc Anh Ninh</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <p class="tag">Professional Practice in Computing</p>
+        <h1>My Learning Portfolio</h1>
+        <p>
+          This portfolio presents my learning evidence, reflections, and professional development throughout the subject.
+        </p>
+        <a href="#evidence" class="btn">View Evidence</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2>About Me</h2>
+
+        <p>
+          I am currently studying computing and software development, with a strong interest in building secure, reliable, and well-designed technology solutions. My long-term career goal is to become a Solution Architect, where I can combine technical knowledge, system design skills, and professional judgement to create effective solutions for organisations.
+        </p>
+
+        <p>
+          Through Professional Practice in Computing, I have developed a better understanding of the responsibilities of IT professionals. I learned that professional practice is not only about technical skills, but also about ethics, cybersecurity, Indigenous professional capability, communication, collaboration, and responsible decision-making.
+        </p>
+
+        <p>
+          This portfolio presents evidence of my learning activities and reflects how these activities support my future career pathway. The evidence included in this portfolio shows my progress in ethical practice, cybersecurity awareness, software development tools, and professional responsibility.
+        </p>
+      </div>
+    </section>
+
+    <section id="evidence" class="section container">
+      <div class="section-title">
+        <h2>Evidence Collection</h2>
+        <p>Filter evidence by module or category.</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="ethics">Working Ethically in the IT Industry</button>
+        <button class="filter" data-filter="indigenous">Indigenous Professional Capability</button>
+        <button class="filter" data-filter="cybersecurity">Introduction to Cybersecurity</button>
+        <button class="filter" data-filter="software">Software Development</button>
+      </div>
+
+      <div class="evidence-grid" id="evidenceGrid"></div>
+    </section>
+
+    <section id="reflection" class="section reflection-section">
+    <div class="container">
+      <h2>Overall Reflection</h2>
+
+      <div class="reflection-content">
+        <p>
+          This portfolio presents evidence of the professional learning activities I completed as part of Assessment 3. 
+          My long-term career goal is to become a Solution Architect, so I focused on learning activities that support 
+          both technical capability and professional responsibility.
+        </p>
+
+        <p>
+          Through the <strong>Working Ethically in the IT Industry</strong> module, I developed a stronger understanding 
+          of ethical decision-making in IT. I learned that IT professionals are responsible not only for building systems, 
+          but also for considering privacy, security, trust, fairness, and the possible impact of technology on users and 
+          organisations. The activities about intellectual property, cybersecurity, ethical hacking, and ethical thinking 
+          frameworks helped me understand that technical decisions can create ethical risks if they are not carefully considered.
+        </p>
+
+        <p>
+          The <strong>Indigenous Professional Capability</strong> module helped me understand the importance of respectful 
+          engagement with Indigenous communities. I learned about Reconciliation Action Plans, Free, Prior and Informed Consent, 
+          and the importance of consultation and shared decision-making. This learning reminded me that technology should not 
+          be designed only from a business or technical perspective. It should also respect culture, community knowledge, and 
+          ethical responsibility.
+        </p>
+
+        <p>
+          The <strong>Introduction to Cybersecurity</strong> module strengthened my foundational knowledge of security concepts. 
+          My quiz results show that I developed an understanding of cybersecurity risks, threats, and protection strategies. 
+          This is important for my future pathway because Solution Architects need to design systems that are secure, reliable, 
+          and able to protect sensitive data from the beginning.
+        </p>
+
+        <p>
+          The <strong>Software Development</strong> module helped me improve my understanding of GitHub, version control, and 
+          collaborative development workflows. These skills are important because Solution Architects need to understand how 
+          development teams manage code, collaborate, review changes, and maintain software systems.
+        </p>
+
+        <p>
+          Overall, these learning activities helped me make progress toward the goals I identified in my Assessment 1 
+          Professional Learning Plan. They improved my awareness of ethical practice, Indigenous professional capability, 
+          cybersecurity, and software development tools. These areas are all important for my future career as a Solution 
+          Architect because the role requires both technical knowledge and responsible professional judgement.
+        </p>
+      </div>
+    </div>
+</section>
+
+    <section id="contact" class="section container contact-box">
+      <h2>Contact</h2>
+      <p>Email: DucAnh.Ninh@student.uts.edu.au</p>
+      <p>GitHub: <a href="https://github.com/envydiace" target="_blank">https://github.com/envydiace</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/duc-anh-ninh-964570224" target="_blank">https://www.linkedin.com/in/duc-anh-ninh-964570224</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Professional Portfolio. All rights reserved.</p>
+  </footer>
+
+  <div class="image-modal" id="imageModal">
+    <span class="modal-close" id="modalClose">&times;</span>
+
+    <img id="modalImage" src="" alt="Large evidence image">
+
+    <div class="modal-text">
+      <h3 id="modalTitle"></h3>
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
