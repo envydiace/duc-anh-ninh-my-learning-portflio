@@ -95,6 +95,42 @@ const evidenceList = [
     alt: "Screenshot showing the GitHub Workflow Quiz 2 result with a score of 10 out of 10.",
     dataCategory: "software",
     category: "Software Development"
+  },
+  {
+    title: "Cloud Computing Subject Enrolment",
+    caption:
+      "This screenshot shows that I am enrolled in the subject Cloud Computing and Software as a Service. This subject supports Goal 4 of my Professional Learning Plan by helping me develop knowledge of cloud computing concepts, cloud service models, and platform-based application development. This learning is directly relevant to my future pathway as a Solution Architect.",
+    imageSrc: "evidence/cloud/evidence1.png",
+    alt: "Screenshot showing enrolment in the Cloud Computing and Software as a Service subject.",
+    dataCategory: "cloud",
+    category: "Cloud Computing"
+  },
+  {
+    title: "Cloud Computing Assignments",
+    caption:
+      "This screenshot shows the assignments in the Cloud Computing and Software as a Service subject. The assignments include Application Development using Force.com PaaS and an AWS-based application deployment task. These activities provide evidence that I am actively developing practical cloud computing skills related to platform services, application development, and cloud deployment.",
+    imageSrc: "evidence/cloud/evidence2.png",
+    alt: "Screenshot showing assignments for the Cloud Computing and Software as a Service subject.",
+    dataCategory: "cloud",
+    category: "Cloud Computing"
+  },
+  {
+    title: "Force.com PaaS Application Development",
+    caption:
+      "This screenshot shows the application I developed using the Force.com Platform as a Service environment for Assignment 2 in the Cloud Computing and Software as a Service subject. This evidence demonstrates practical experience with cloud-based application development and helped me understand how PaaS platforms support application creation without requiring developers to manage all underlying infrastructure.",
+    imageSrc: "evidence/cloud/evidence3.png",
+    alt: "Screenshot showing a Salesforce Force.com application developed for a cloud computing assignment.",
+    dataCategory: "cloud",
+    category: "Cloud Computing"
+  },
+  {
+    title: "AWS Application Deployment Requirement",
+    caption:
+      "This screenshot shows the requirements for Assignment 3 in the Cloud Computing and Software as a Service subject, which includes an architecture overview and a developed system in AWS. Although this assignment is still in progress, it provides evidence that I am continuing to develop cloud deployment and architecture skills. This connects directly to my goal of building cloud architecture skills for enterprise systems.",
+    imageSrc: "evidence/cloud/evidence4.png",
+    alt: "Screenshot showing assignment requirements for developing and deploying a system in AWS.",
+    dataCategory: "cloud",
+    category: "Cloud Computing"
   }
 ];
 
